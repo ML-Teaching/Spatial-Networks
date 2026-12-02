@@ -13,8 +13,7 @@ csl: "refs/references.csl"
 Bienvenue dans ce module sur les **réseaux spatiaux** avec **R**. Ce module vous 
 propose une exploration approfondie des réseaux spatiaux, et plus particulièrement 
 des **interactions spatiales**, à travers l’utilisation des packages 
-**TDLM** [[@Lenormand2023]](#refs) et 
-**bioregion** [[@Denelle2025]](#refs). 
+**TDLM** [[@Lenormand2023]](#refs) et **bioregion** [[@Denelle2025]](#refs). 
 
 Vous apprendrez à utiliser :
 
