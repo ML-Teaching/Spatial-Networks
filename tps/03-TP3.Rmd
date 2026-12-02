@@ -262,7 +262,7 @@ clu <- bioregion_colors(clu, palette = "Pastel")
 # Bioregions
 bioreg <- map_bioregions(clu, 
                          vegesf, 
-                         write_clusters = TRUE,
+                         map_as_output = TRUE,
                          plot = TRUE)
 ```
 

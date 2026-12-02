@@ -5,7 +5,7 @@
    viewBox="0 0 453.59999 340.20001"
    id="svg2"
    version="1.1"
-   inkscape:version="1.4.3 (1:1.4.3+202512261035+0d15f75042)"
+   inkscape:version="1.4.4 (1:1.4.4+202605061436+dcaf3e7d9e)"
    sodipodi:docname="Cours_Introduction.svg"
    inkscape:export-filename="C:\Users\lenormand\Desktop\PopGen.png"
    inkscape:export-xdpi="600"
@@ -26,7 +26,7 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="2.08"
-     inkscape:cx="221.63462"
+     inkscape:cx="228.36538"
      inkscape:cy="169.95192"
      inkscape:document-units="px"
      inkscape:current-layer="layer2"
@@ -76880,19 +76880,19 @@
        inkscape:export-filename="/home/maxime/Desktop/FG"
        id="text4197-9"
        y="1061.1808"
-       x="226.97751"
+       x="227.15497"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.6674px;line-height:0%;font-family:'Futura LT';-inkscape-font-specification:'Futura LT';letter-spacing:0px;word-spacing:0px;display:inline;fill:#00a3a6;fill-opacity:1;stroke:none;stroke-width:1.13895px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-style:normal;font-variant:normal;font-weight:800;font-stretch:normal;font-size:18.2039px;line-height:1.25;font-family:'Futura LT';-inkscape-font-specification:'Futura LT Ultra-Bold';text-align:center;text-anchor:middle;fill:#00a3a6;fill-opacity:1;stroke-width:1.13895px"
          y="1061.1808"
-         x="226.97751"
+         x="227.15497"
          id="tspan4199"
          sodipodi:role="line">Maxime Lenormand</tspan><tspan
          style="font-style:normal;font-variant:normal;font-weight:800;font-stretch:normal;font-size:13.653px;line-height:1.25;font-family:'Futura LT';-inkscape-font-specification:'Futura LT Ultra-Bold';text-align:center;text-anchor:middle;fill:#00a3a6;fill-opacity:1;stroke-width:1.13895px"
          y="1079.7261"
-         x="226.97751"
+         x="227.15497"
          sodipodi:role="line"
-         id="tspan12441">Chargé de recherche, UMR TETIS, INRAE</tspan></text>
+         id="tspan12441">UMR TETIS (INRAE)</tspan></text>
     <g
        id="g1"
        transform="matrix(1.1650813,0,0,1.1650813,-70.34669,-187.33623)"
@@ -77151,12 +77151,12 @@
              style="fill:#00a3a6;stroke:none">
             <polygon
                class="cls-19"
-               points="292.64,70.68 405.07,135.86 405.07,266.21 293.14,331.9 180.23,266.21 180.23,135.86 "
+               points="405.07,135.86 405.07,266.21 293.14,331.9 180.23,266.21 180.23,135.86 292.64,70.68 "
                id="polygon1"
                style="fill:#00a3a6;stroke:none" />
             <polygon
                class="cls-6"
-               points="180.23,266.21 180.23,135.86 292.64,70.68 405.07,135.86 405.07,266.21 293.14,331.9 "
+               points="180.23,135.86 292.64,70.68 405.07,135.86 405.07,266.21 293.14,331.9 180.23,266.21 "
                id="polygon2"
                style="fill:#00a3a6;stroke:none;stroke-miterlimit:10" />
           </g>
@@ -77448,222 +77448,6 @@
            id="flowPara25413-1"
            style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:18.793px;line-height:1.25;font-family:'Futura LT';-inkscape-font-specification:'Futura LT Bold';fill:#4d4d4d">https://ml-teaching.github.io/Spatial-Networks/</flowPara></flowRoot>
     </a>
-  </g>
-  <g
-     inkscape:groupmode="layer"
-     id="g14572"
-     inkscape:label="Slide1"
-     transform="translate(0,-865.23308)"
-     style="display:none">
-    <flowRoot
-       transform="translate(17.95896,10.363652)"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0.01%;font-family:'Futura LT';-inkscape-font-specification:'Futura LT, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       id="flowRoot14576"
-       xml:space="preserve"><flowRegion
-         id="flowRegion14578"><rect
-           style="text-align:start;text-anchor:start"
-           y="862.9519"
-           x="-7.4579854"
-           height="205.15315"
-           width="410.3063"
-           id="rect14580" /></flowRegion><flowPara
-         style="font-style:normal;font-variant:normal;font-weight:800;font-stretch:normal;font-size:22.2452px;line-height:1.25;font-family:'Futura LT';-inkscape-font-specification:'Futura LT Ultra-Bold';text-align:start;text-anchor:start;fill:#808080"
-         id="flowPara14582">Programme du module</flowPara></flowRoot>
-    <path
-       sodipodi:type="star"
-       style="fill:#00a3a6"
-       id="path4"
-       inkscape:flatsided="false"
-       sodipodi:sides="3"
-       sodipodi:cx="87.708435"
-       sodipodi:cy="973.33881"
-       sodipodi:r1="8.8649464"
-       sodipodi:r2="4.4324732"
-       sodipodi:arg1="-0.076771891"
-       sodipodi:arg2="0.97042566"
-       inkscape:rounded="0"
-       inkscape:randomized="0"
-       d="m 96.54727,972.6589 -6.334716,4.33726 -6.334717,4.33726 -0.588819,-7.65466 -0.58882,-7.65465 6.923536,3.31739 z"
-       inkscape:transform-center-x="-1.6847931"
-       transform="matrix(0.75797585,0.05831068,-0.05831068,0.75797585,29.850597,200.57955)"
-       inkscape:transform-center-y="-7.4910776e-06" />
-    <text
-       xml:space="preserve"
-       style="font-style:oblique;font-weight:800;font-size:19.0653px;font-family:'Futura LT';-inkscape-font-specification:'Futura LT Ultra-Bold Oblique';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#00a3a6;stroke-width:1.02135"
-       x="55.803055"
-       y="948.80896"
-       id="text4"><tspan
-         sodipodi:role="line"
-         id="tspan4"
-         x="55.803055"
-         y="948.80896"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:19.0653px;font-family:'Futura LT';-inkscape-font-specification:'Futura LT';fill:#000000;stroke-width:1.02135">Trois demi-journées</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:oblique;font-weight:800;font-size:14.5991px;font-family:'Futura LT';-inkscape-font-specification:'Futura LT Ultra-Bold Oblique';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;display:inline;fill:#00a3a6;stroke-width:0.7821"
-       x="92.453712"
-       y="974.33575"
-       id="text4-6"><tspan
-         sodipodi:role="line"
-         id="tspan4-7"
-         x="92.453712"
-         y="974.33575"
-         style="font-style:oblique;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.5991px;font-family:'Futura LT';-inkscape-font-specification:'Futura LT Oblique';fill:#000000;stroke-width:0.7821">9h -&gt; 12h30</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:oblique;font-weight:800;font-size:14.5991px;font-family:'Futura LT';-inkscape-font-specification:'Futura LT Ultra-Bold Oblique';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;display:inline;fill:#00a3a6;stroke-width:0.7821"
-       x="92.453712"
-       y="994.2702"
-       id="text4-6-3"><tspan
-         sodipodi:role="line"
-         id="tspan4-7-5"
-         x="92.453712"
-         y="994.2702"
-         style="font-style:oblique;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.5991px;font-family:'Futura LT';-inkscape-font-specification:'Futura LT Oblique';fill:#000000;stroke-width:0.7821">13h30 -&gt; 17h</tspan></text>
-    <path
-       style="fill:#000000;stroke-width:1.00126"
-       d="m 81.817907,959.34303 -0.481376,34.65898"
-       id="path5" />
-    <path
-       style="fill:#000000;stroke-width:1.00126"
-       d="m 12.533748,973.55419 v 9.78601"
-       id="path6" />
-    <path
-       style="fill:#000000;stroke-width:1.00126"
-       d="M 12.533748,971.72462 V 983.3402"
-       id="path7" />
-    <path
-       style="fill:#000000;stroke-width:3.26662"
-       d="M 87.267161,975.92403 V 960.82799"
-       id="path8" />
-    <path
-       style="fill:#000000;stroke:#000000;stroke-width:0.750944;stroke-opacity:1"
-       d="m 85.343591,959.34384 -0.02128,39.52689"
-       id="path9"
-       sodipodi:nodetypes="cc" />
-    <path
-       sodipodi:type="star"
-       style="display:inline;fill:#00a3a6"
-       id="path4-2"
-       inkscape:flatsided="false"
-       sodipodi:sides="3"
-       sodipodi:cx="87.708435"
-       sodipodi:cy="973.33881"
-       sodipodi:r1="8.8649464"
-       sodipodi:r2="4.4324732"
-       sodipodi:arg1="-0.076771891"
-       sodipodi:arg2="0.97042566"
-       inkscape:rounded="0"
-       inkscape:randomized="0"
-       d="m 96.54727,972.6589 -6.334716,4.33726 -6.334717,4.33726 -0.588819,-7.65466 -0.58882,-7.65465 6.923536,3.31739 z"
-       inkscape:transform-center-x="-1.6847931"
-       transform="matrix(0.75797585,0.05831068,-0.05831068,0.75797585,29.850597,284.68532)"
-       inkscape:transform-center-y="-1.4995845e-05" />
-    <text
-       xml:space="preserve"
-       style="font-style:oblique;font-weight:800;font-size:19.0653px;font-family:'Futura LT';-inkscape-font-specification:'Futura LT Ultra-Bold Oblique';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;display:inline;fill:#00a3a6;stroke-width:1.02135"
-       x="55.803055"
-       y="1032.9147"
-       id="text4-9"><tspan
-         sodipodi:role="line"
-         id="tspan4-1"
-         x="55.803055"
-         y="1032.9147"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:19.0653px;font-family:'Futura LT';-inkscape-font-specification:'Futura LT';fill:#000000;stroke-width:1.02135">Cours et travaux pratiques</tspan></text>
-    <path
-       sodipodi:type="star"
-       style="display:inline;fill:#00a3a6"
-       id="path4-2-2"
-       inkscape:flatsided="false"
-       sodipodi:sides="3"
-       sodipodi:cx="87.708435"
-       sodipodi:cy="973.33881"
-       sodipodi:r1="8.8649464"
-       sodipodi:r2="4.4324732"
-       sodipodi:arg1="-0.076771891"
-       sodipodi:arg2="0.97042566"
-       inkscape:rounded="0"
-       inkscape:randomized="0"
-       d="m 96.54727,972.6589 -6.334716,4.33726 -6.334717,4.33726 -0.588819,-7.65466 -0.58882,-7.65465 6.923536,3.31739 z"
-       inkscape:transform-center-x="-1.6847931"
-       transform="matrix(0.75797585,0.05831068,-0.05831068,0.75797585,29.850597,412.84651)"
-       inkscape:transform-center-y="-9.7650126e-06" />
-    <text
-       xml:space="preserve"
-       style="font-style:oblique;font-weight:800;font-size:19.0653px;font-family:'Futura LT';-inkscape-font-specification:'Futura LT Ultra-Bold Oblique';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;display:inline;fill:#00a3a6;stroke-width:1.02135"
-       x="55.803055"
-       y="1161.0759"
-       id="text4-9-3"><tspan
-         sodipodi:role="line"
-         id="tspan4-1-7"
-         x="55.803055"
-         y="1161.0759"
-         style="font-style:oblique;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:19.0653px;font-family:'Futura LT';-inkscape-font-specification:'Futura LT Oblique';fill:#000000;stroke-width:1.02135">Cours sur les services de transport [SILAT]</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:oblique;font-weight:800;font-size:14.5991px;font-family:'Futura LT';-inkscape-font-specification:'Futura LT Ultra-Bold Oblique';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;display:inline;fill:#00a3a6;stroke-width:0.7821"
-       x="92.453712"
-       y="1058.4415"
-       id="text4-6-2"><tspan
-         sodipodi:role="line"
-         id="tspan4-7-7"
-         x="92.453712"
-         y="1058.4415"
-         style="font-style:oblique;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.5991px;font-family:'Futura LT';-inkscape-font-specification:'Futura LT Oblique';fill:#000000;stroke-width:0.7821">Introduction</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:oblique;font-weight:800;font-size:14.5991px;font-family:'Futura LT';-inkscape-font-specification:'Futura LT Ultra-Bold Oblique';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;display:inline;fill:#00a3a6;stroke-width:0.7821"
-       x="92.453712"
-       y="1078.3761"
-       id="text4-6-3-0"><tspan
-         sodipodi:role="line"
-         id="tspan4-7-5-9"
-         x="92.453712"
-         y="1078.3761"
-         style="font-style:oblique;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.5991px;font-family:'Futura LT';-inkscape-font-specification:'Futura LT Oblique';fill:#000000;stroke-width:0.7821">TP1 - Premiers pas avec R</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:oblique;font-weight:800;font-size:14.5991px;font-family:'Futura LT';-inkscape-font-specification:'Futura LT Ultra-Bold Oblique';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;display:inline;fill:#00a3a6;stroke-width:0.7821"
-       x="92.453712"
-       y="1100.4038"
-       id="text4-6-3-0-1"><tspan
-         sodipodi:role="line"
-         id="tspan4-7-5-9-8"
-         x="92.453712"
-         y="1100.4038"
-         style="font-style:oblique;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.5991px;font-family:'Futura LT';-inkscape-font-specification:'Futura LT Oblique';fill:#000000;stroke-width:0.7821">TP2 - Estimation des flux domicile-travail</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:oblique;font-weight:800;font-size:14.5991px;font-family:'Futura LT';-inkscape-font-specification:'Futura LT Ultra-Bold Oblique';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;display:inline;fill:#00a3a6;stroke-width:0.7821"
-       x="92.453712"
-       y="1122.4315"
-       id="text4-6-3-0-1-9"><tspan
-         sodipodi:role="line"
-         id="tspan4-7-5-9-8-2"
-         x="92.453712"
-         y="1122.4315"
-         style="font-style:oblique;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.5991px;font-family:'Futura LT';-inkscape-font-specification:'Futura LT Oblique';fill:#000000;stroke-width:0.7821">TP3 - Analyse de réseaux biogéographiques</tspan></text>
-    <path
-       style="display:inline;fill:#000000;stroke-width:1.00126"
-       d="m 81.817907,1043.4489 -0.481376,34.6589"
-       id="path5-3" />
-    <path
-       style="display:inline;fill:#000000;stroke-width:1.00126"
-       d="m 12.533748,1057.66 v 9.786"
-       id="path6-6" />
-    <path
-       style="display:inline;fill:#000000;stroke-width:1.00126"
-       d="m 12.533748,1055.8304 v 11.6156"
-       id="path7-0" />
-    <path
-       style="display:inline;fill:#000000;stroke-width:3.26662"
-       d="m 87.267161,1060.0297 v -15.0959"
-       id="path8-6" />
-    <path
-       style="display:inline;fill:#000000;stroke:#000000;stroke-width:0.750944;stroke-opacity:1"
-       d="m 85.343478,1043.4438 -0.02105,85.2691"
-       id="path9-2"
-       sodipodi:nodetypes="cc" />
   </g>
   <g
      style="display:none"

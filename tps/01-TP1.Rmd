@@ -114,9 +114,11 @@ save(df, file = "Data.rda")
 
 # Export graphique en PDF
 pdf("Figure1.pdf")
-plot(df$x, df$y,
-     xlab = "x", ylab = "y", col = "steelblue3", pch = 19,
-     main = "Exemple d'export")
+
+  plot(df$x, df$y,
+       xlab = "x", ylab = "y", col = "steelblue3", pch = 19,
+       main = "Exemple d'export")
+
 dev.off()
 
 # Import du CSV
