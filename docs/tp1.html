@@ -6,7 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <title>TP1 Premiers pas avec R | Introduction aux réseaux spatiaux avec R</title>
   <meta name="description" content="Réseaux spatiaux" />
-  <meta name="generator" content="bookdown 0.46 and GitBook 2.6.7" />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
 
   <meta property="og:title" content="TP1 Premiers pas avec R | Introduction aux réseaux spatiaux avec R" />
   <meta property="og:type" content="book" />
@@ -330,16 +330,18 @@ d’un graphique en <strong>.pdf</strong>, puis leur réimportation.</p>
 <span id="cb5-9"><a href="tp1.html#cb5-9" tabindex="-1"></a></span>
 <span id="cb5-10"><a href="tp1.html#cb5-10" tabindex="-1"></a><span class="co"># Export graphique en PDF</span></span>
 <span id="cb5-11"><a href="tp1.html#cb5-11" tabindex="-1"></a><span class="fu">pdf</span>(<span class="st">&quot;Figure1.pdf&quot;</span>)</span>
-<span id="cb5-12"><a href="tp1.html#cb5-12" tabindex="-1"></a><span class="fu">plot</span>(df<span class="sc">$</span>x, df<span class="sc">$</span>y,</span>
-<span id="cb5-13"><a href="tp1.html#cb5-13" tabindex="-1"></a>     <span class="at">xlab =</span> <span class="st">&quot;x&quot;</span>, <span class="at">ylab =</span> <span class="st">&quot;y&quot;</span>, <span class="at">col =</span> <span class="st">&quot;steelblue3&quot;</span>, <span class="at">pch =</span> <span class="dv">19</span>,</span>
-<span id="cb5-14"><a href="tp1.html#cb5-14" tabindex="-1"></a>     <span class="at">main =</span> <span class="st">&quot;Exemple d&#39;export&quot;</span>)</span>
-<span id="cb5-15"><a href="tp1.html#cb5-15" tabindex="-1"></a><span class="fu">dev.off</span>()</span>
+<span id="cb5-12"><a href="tp1.html#cb5-12" tabindex="-1"></a></span>
+<span id="cb5-13"><a href="tp1.html#cb5-13" tabindex="-1"></a>  <span class="fu">plot</span>(df<span class="sc">$</span>x, df<span class="sc">$</span>y,</span>
+<span id="cb5-14"><a href="tp1.html#cb5-14" tabindex="-1"></a>       <span class="at">xlab =</span> <span class="st">&quot;x&quot;</span>, <span class="at">ylab =</span> <span class="st">&quot;y&quot;</span>, <span class="at">col =</span> <span class="st">&quot;steelblue3&quot;</span>, <span class="at">pch =</span> <span class="dv">19</span>,</span>
+<span id="cb5-15"><a href="tp1.html#cb5-15" tabindex="-1"></a>       <span class="at">main =</span> <span class="st">&quot;Exemple d&#39;export&quot;</span>)</span>
 <span id="cb5-16"><a href="tp1.html#cb5-16" tabindex="-1"></a></span>
-<span id="cb5-17"><a href="tp1.html#cb5-17" tabindex="-1"></a><span class="co"># Import du CSV</span></span>
-<span id="cb5-18"><a href="tp1.html#cb5-18" tabindex="-1"></a>df_csv <span class="ot">&lt;-</span> <span class="fu">read.csv2</span>(<span class="st">&quot;Data.csv&quot;</span>)</span>
-<span id="cb5-19"><a href="tp1.html#cb5-19" tabindex="-1"></a></span>
-<span id="cb5-20"><a href="tp1.html#cb5-20" tabindex="-1"></a><span class="co"># Import de l&#39;objet R sauvegardé</span></span>
-<span id="cb5-21"><a href="tp1.html#cb5-21" tabindex="-1"></a><span class="fu">load</span>(<span class="st">&quot;Data.rda&quot;</span>) <span class="co"># recharge l&#39;objet df</span></span></code></pre></div>
+<span id="cb5-17"><a href="tp1.html#cb5-17" tabindex="-1"></a><span class="fu">dev.off</span>()</span>
+<span id="cb5-18"><a href="tp1.html#cb5-18" tabindex="-1"></a></span>
+<span id="cb5-19"><a href="tp1.html#cb5-19" tabindex="-1"></a><span class="co"># Import du CSV</span></span>
+<span id="cb5-20"><a href="tp1.html#cb5-20" tabindex="-1"></a>df_csv <span class="ot">&lt;-</span> <span class="fu">read.csv2</span>(<span class="st">&quot;Data.csv&quot;</span>)</span>
+<span id="cb5-21"><a href="tp1.html#cb5-21" tabindex="-1"></a></span>
+<span id="cb5-22"><a href="tp1.html#cb5-22" tabindex="-1"></a><span class="co"># Import de l&#39;objet R sauvegardé</span></span>
+<span id="cb5-23"><a href="tp1.html#cb5-23" tabindex="-1"></a><span class="fu">load</span>(<span class="st">&quot;Data.rda&quot;</span>) <span class="co"># recharge l&#39;objet df</span></span></code></pre></div>
 </div>
 <div id="les-librairies" class="section level2 hasAnchor" number="1.3">
 <h2><span class="header-section-number">1.3</span> Les librairies<a href="tp1.html#les-librairies" class="anchor-section" aria-label="Anchor link to header"></a></h2>
